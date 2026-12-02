@@ -53,6 +53,13 @@ Synthèse is an independent workshop in France. It builds websites and applicati
   </tr>
   <tr>
     <td>
+      <a href="https://github.com/synthe-se/esp32c3-nrf24"><b>esp32c3-nrf24</b></a><br>
+      <img src="https://raw.githubusercontent.com/synthe-se/.github/main/profile/assets/sig-esp32c3-nrf24.svg" width="120" alt="">
+    </td>
+    <td>The ESP32-C3's own Bluetooth radio, taught to speak nRF24: frames bit-exact up to 2525 MHz, no module, no wiring. A Rust crate, built on the ESPwn32 research.</td>
+  </tr>
+  <tr>
+    <td>
       <a href="https://github.com/synthe-se/frame-kernel"><b>frame-kernel</b></a><br>
       <img src="https://raw.githubusercontent.com/synthe-se/.github/main/profile/assets/sig-frame-kernel.svg" width="120" alt="">
     </td>

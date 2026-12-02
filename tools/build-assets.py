@@ -25,7 +25,7 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 
 OUT = Path(__file__).resolve().parent.parent / "profile" / "assets"
-PROJECTS = ["maison", "clapier", "synthboard", "uniseal", "frame-kernel"]
+PROJECTS = ["maison", "clapier", "synthboard", "uniseal", "frame-kernel", "esp32c3-nrf24"]
 
 THEMES = {
     "light": {"ink": "#1B222C", "muted": "#525A66", "accent": "#0E5E68", "soft": "#4E8A92", "hum": ".45"},
