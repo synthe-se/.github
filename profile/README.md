@@ -25,6 +25,13 @@ Synthèse is an independent workshop in France. It builds websites and applicati
 <table>
   <tr>
     <td width="190">
+      <a href="https://github.com/synthe-se/esp32c3-nrf24"><b>esp32c3-nrf24</b></a><br>
+      <img src="https://raw.githubusercontent.com/synthe-se/.github/main/profile/assets/sig-esp32c3-nrf24.svg" width="120" alt="">
+    </td>
+    <td>The ESP32-C3's own Bluetooth radio, taught to speak nRF24: frames bit-exact up to 2525 MHz, no module, no wiring. A Rust crate, built on the ESPwn32 research.</td>
+  </tr>
+  <tr>
+    <td>
       <a href="https://github.com/synthe-se/maison"><b>Maison</b></a><br>
       <img src="https://raw.githubusercontent.com/synthe-se/.github/main/profile/assets/sig-maison.svg" width="120" alt="">
     </td>
@@ -50,13 +57,6 @@ Synthèse is an independent workshop in France. It builds websites and applicati
       <img src="https://raw.githubusercontent.com/synthe-se/.github/main/profile/assets/sig-uniseal.svg" width="120" alt="">
     </td>
     <td>Old Logitech Unifying receivers, given a second life as the key of a small file vault. Rust, SDL2, real crypto.</td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/synthe-se/esp32c3-nrf24"><b>esp32c3-nrf24</b></a><br>
-      <img src="https://raw.githubusercontent.com/synthe-se/.github/main/profile/assets/sig-esp32c3-nrf24.svg" width="120" alt="">
-    </td>
-    <td>The ESP32-C3's own Bluetooth radio, taught to speak nRF24: frames bit-exact up to 2525 MHz, no module, no wiring. A Rust crate, built on the ESPwn32 research.</td>
   </tr>
   <tr>
     <td>
